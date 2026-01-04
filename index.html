@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T2 - Личный кабинет</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">T2</div>
+            <div class="user-info">Баланс: <span id="balance">500</span> ₽</div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="my-status">
+            <h1>Мой тариф</h1>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="value" id="current-gb">45</span>
+                    <span class="label">ГБ</span>
+                </div>
+                <div class="stat-card">
+                    <span class="value" id="current-min">650</span>
+                    <span class="label">Мин</span>
+                </div>
+                <div class="stat-card">
+                    <span class="value" id="current-sms">82</span>
+                    <span class="label">SMS</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="tariffs">
+            <h2>Доступные тарифы</h2>
+            <div id="tariffs-list" class="tariffs-grid">
+                <!-- Тарифы генерируются через JS -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
